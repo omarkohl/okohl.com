@@ -18,7 +18,7 @@ What happens is the following:
 
 For example:
 
-Person A: A runaway trolley is on train tracks hurtling towards 5 people who
+Person A: A runaway trolley is on a train track hurtling towards 5 people who
 are tied to the tracks. There is a lever right in front of you that you can
 pull that would divert the trolley to separate tracks on which only one person
 is tied. Would you pull the lever?
@@ -29,15 +29,17 @@ I find this kind of thing pretty annoying because I can keep adding more and
 more conditions to the thought experiment to close all loopholes without
 changing anything fundamental about what it is asking about.
 
-For example: A runaway trolley is on train tracks hurtling towards 5 people who
-are tied to the tracks. There is a lever right in front of you that you can
+For example: A runaway trolley is on a train track hurtling towards 5 people
+who are tied to the tracks. There is a lever right in front of you that you can
 pull that would divert the trolley to separate tracks on which only one person
-is tied. **You are chained to the lever and can barely move your arms.** Would
-you pull the lever?
+is tied. **You are chained to the floor.** Would you pull the lever?
 
-Importantly, with _fighting the hypothetical_ I am only pointing to this kind of
-loophole-finding, not to identifying an actual flaw in the thought experiment
-that might invalidate it.
+Importantly, with _fighting the hypothetical_ I am only pointing to this kind
+of loophole-finding, not to identifying an actual flaw in the thought
+experiment that might invalidate it. It is also valid not to engage with a
+thought experiment because you don't have the time, because the interaction is
+adversarial or for other reasons. In that case I suggest you be silent or
+explicitly state that you are not going to engage because of X.
 
 I suspect people _fight the hypothetical_ for one (or a combination) of the
 following reasons:
@@ -52,52 +54,56 @@ following reasons:
 3. They are trolling (i.e. being disruptive for their own gratification).
 4. They don't understand the thought experiment.
 
-I realize that explanations 3 and 4 can be weaponized and are at best a very
-non-charitable way of interpreting someone else's actions. Nonetheless I wanted
-to include them because I think they sometimes occur. We should not assume
-those explanations to be right lightly.
+I realize that reasons 3 and 4 can be weaponized and are at best a very
+uncharitable way of interpreting someone else's actions. Nonetheless I wanted
+to include them because I think they sometimes occur. We should not lightly
+assume those explanations to be right.
 
 I think there is an additional related reason, namely claiming that the thought
 experiment is _unrealistic_, leaving out crucial details that would matter in
-anything resembling real life. I believe this is part of 2 because I suspect
-this objection is only raised when the thought experiment leads somewhere that
-the listener does not want to go.
+anything resembling real life or simply not useful. I believe this is part of
+reason 2 because I suspect this objection is only raised when the thought
+experiment leads somewhere that the listener does not want to go. If it's
+really only about the _usefulness_ of the thought experiment, you can kindly ask
+the listener to humor you and later expand on the applicability.
 
 ## What to do about it?
 
 If you are the person who is doing the _fighting_, what do I suggest you do?
 
-1. Just don't or at least flag that this is what you are doing. Ideally, find a
-   different way of being part of the conversation.
-2. Answer the thought experiment directly and then explain what you dislike
-   about the implications or which crucial details it is omitting that would
-   make it meaningful for anything that _actually_ matters. It is also
-   perfectly fine to go step by step through a chain of reasoning and conclude
-   with something like this: "Right now I can't find a flaw with any of the
-   steps but I still dislike the conclusion and don't agree with it. I expect
-   there is a flaw in something you said that I don't see right now." or "Your
-   chain of reasoning is making me uncomfortable even though I am currently
-   unable to refute it."
-3. Just don't. If you have a problem with the speaker or the group, address it
-   directly. Otherwise, get a hobby.
-4. Ask for the thought experiment to be rephrased, explained in more detail or
-   with a different framing.
+1. Reason 1 (being included): Find a different way of being part of the
+   conversation, _clearly_ flag that you are only joking etc.
+2. Reason 2 (implications): Answer the thought experiment directly and then
+   explain what you dislike about the implications or which crucial details it
+   is omitting that would make it meaningful for anything that _actually_
+   matters. It is also perfectly fine to go step by step through a chain of
+   reasoning and conclude with something like this: "Right now I can't find a
+   flaw with any of the steps but I still dislike the conclusion and don't
+   agree with it. I expect there is a flaw in something you said that I don't
+   see right now." or "Your chain of reasoning is making me uncomfortable even
+   though I am currently unable to refute it."
+3. Reason 3 (trolling): Just don't. If you have a problem with the speaker or the group,
+   address it directly. Otherwise, get a hobby.
+4. Reason 4 (understanding): Ask for the thought experiment to be rephrased,
+   explained in more detail or with a different framing.
 
-If you are the speaker who posed the thought experiment (or an observer):
+If you are the speaker who posed the thought experiment (or an observer), I
+suggest you share this piece of writing and do the following:
 
-- Point the _fighter_ to this piece of writing.
-- If you suspect that 2 is the case, ask directly whether they are worried
-  about what the thought experiment implies. Ask them if they would agree to a
-  two-step process where first you talk about the thought experiment as stated
-  with all its potential flaws and then about the implications, applicability
-  to real life etc.
-- If you suspect with good reason that 3 is the case, call them out on it and
-  ask them to stop.
-- If you suspect with good reason that 4 is the case, try rephrasing or
-  reframing the thought experiment in a different manner without being
-  condescending. If someone does not understand what you are saying it is my
-  opinion that this is mostly your responsibility, not theirs. You are the one
-  who did something wrong by communicating unclearly.
+1. Reason 1 (being included): Try to include them in other ways and maybe
+   gently call them out on it?
+2. Reason 2 (implications): Ask directly whether they are worried about what
+   the thought experiment implies. Ask them if they would agree to a two-step
+   process where first you talk about the thought experiment as stated with all
+   its potential flaws and then about the implications, applicability to real
+   life etc.
+3. Reason 3 (trolling): If you suspect with good reason that this is the case,
+   call them out on it and ask them to stop.
+4. Reason 4 (understanding): If you suspect with good reason that this is the
+   case, try rephrasing or reframing the thought experiment in a different
+   manner without being condescending. If someone does not understand what you
+   are saying, it is my opinion that this is mostly your responsibility, not
+   theirs. You are the one who did something wrong by communicating unclearly.
 
 [^1]:
     A while back I asked Claude whether there was a common phrase to describe
