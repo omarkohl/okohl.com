@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { markdownToHtml } from "satteri";
-import { sidenotes, wikiLinks } from "./markdown";
+import { math, sidenotes, wikiLinks } from "./markdown";
 
 const html = (md: string) =>
   markdownToHtml(md, {
@@ -28,6 +28,29 @@ describe("wikiLinks", () => {
   it("leaves ordinary links alone", () => {
     expect(html("[a](/x/) [b](https://x.org)")).toBe(
       '<p><a href="/x/">a</a> <a href="https://x.org">b</a></p>',
+    );
+  });
+});
+
+describe("math", () => {
+  const render = (md: string) =>
+    markdownToHtml(md, {
+      features: { math: { singleDollarTextMath: false } },
+      hastPlugins: [math],
+    }).html;
+
+  it("renders inline and display math", () => {
+    const inline = render("A $$x^2$$ B");
+    expect(inline).toContain('<p>A <span class="katex">');
+    expect(inline).not.toContain("katex-display");
+    const display = render("$$\nx^2\n$$");
+    expect(display).toContain('<span class="katex-display">');
+    expect(display).not.toContain("<pre>");
+  });
+
+  it("leaves dollar amounts and ordinary code alone", () => {
+    expect(render("$5 or $10 `x`")).toContain(
+      "<p>$5 or $10 <code>x</code></p>",
     );
   });
 });

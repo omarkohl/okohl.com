@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import katex from "katex";
 import { defineHastPlugin, defineMdastPlugin, type HastNode } from "satteri";
 
 const NOTES_DIR = "src/content/notes";
@@ -95,5 +96,32 @@ export const sidenotes = defineHastPlugin({
         ] as El["children"],
       });
     }
+  },
+});
+
+/** Renders `$$…$$` math with KaTeX at build time, so it needs no JavaScript. */
+export const math = defineHastPlugin({
+  name: "math",
+  element: {
+    filter: ["pre", "code"],
+    visit(node, ctx) {
+      const code =
+        node.tagName === "pre"
+          ? node.children.find((c): c is El => isEl(c, "code"))
+          : node;
+      const classes = code?.properties.className;
+      if (!code || !Array.isArray(classes)) return;
+      const displayMode = classes.includes("math-display");
+      const inlineMode = classes.includes("math-inline");
+      // Display math is replaced together with its <pre>.
+      if (node.tagName === "pre" ? !displayMode : !inlineMode) return;
+      return {
+        type: "raw",
+        value: katex.renderToString(ctx.textContent(code), {
+          displayMode,
+          throwOnError: true,
+        }),
+      };
+    },
   },
 });

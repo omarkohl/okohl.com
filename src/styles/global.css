@@ -90,6 +90,11 @@
 .prose a {
   font-weight: inherit;
 }
+/* Wide formulas scroll on their own instead of widening the page. */
+.prose .katex-display {
+  overflow: auto hidden;
+  padding-block: 2px;
+}
 
 /* Footnotes: a list under the text on narrow screens, sidenotes on wide ones. */
 .prose .sidenote {

@@ -27,4 +27,6 @@ draft: false
 
 Link notes with `[[other-slug]]` (shows the title of that note), `[[other-slug|text]]` or plain markdown `[text](/other-slug/)`. Backlinks are computed from these links.
 
+Write math in LaTeX between `$$`, inline or as a block with `$$` on its own lines. A single `$` is literal text.
+
 Footnotes (`text[^1]` and `[^1]: …`) become sidenotes in the margin on wide screens.
